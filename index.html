@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Династия — салон красоты</title>
+<meta name="description" content="Салон красоты «Династия»: парикмахерские услуги, окрашивание, маникюр, брови, СПА для волос, солярий. Ежедневно с 10:00 до 20:00.">
+<meta name="theme-color" content="#2a0312">
+<meta property="og:title" content="Династия — салон красоты">
+<meta property="og:description" content="Стрижки, цвет, ногти, брови и уход за волосами. Ежедневно 10:00–20:00.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 90'%3E%3Crect width='120' height='90' fill='%232a0312'/%3E%3Cpath d='M12 70 L6 24 L34 46 L60 10 L86 46 L114 24 L108 70 Z' fill='none' stroke='%23e8c878' stroke-width='6' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" id="glow"></div>
+<div class="grain"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e0a4"/><stop offset=".5" stop-color="#c99a45"/><stop offset="1" stop-color="#f3d58b"/>
+    </linearGradient>
+    <symbol id="crown" viewBox="0 0 120 90">
+      <path d="M8 72 L2 22 L32 46 L60 6 L88 46 L118 22 L112 72 Z" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M8 82 H112" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="2" cy="20" r="4" fill="url(#gold)"/><circle cx="60" cy="5" r="4.5" fill="url(#gold)"/><circle cx="118" cy="20" r="4" fill="url(#gold)"/>
+      <path d="M60 28 L68 46 L60 64 L52 46 Z" fill="url(#gold)" opacity=".9"/>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <a class="brand" href="#hero" aria-label="Династия — наверх">
+    <svg class="brand__crown" aria-hidden="true"><use href="#crown"/></svg>
+    <span>Династия</span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Разделы сайта">
+    <a href="#houses"><i>01</i>Направления</a>
+    <a href="#prices"><i>02</i>Прайс</a>
+    <a href="#visit"><i>03</i>Время работы</a>
+    <div class="nav__foot">
+      <a class="nav__tel" href="#prices">Услуги и цены</a>
+      <span>ежедневно 10:00–20:00</span>
+    </div>
+  </nav>
+  <a class="top__tel" href="#prices">Услуги и цены</a>
+  <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav"><i></i><i></i></button>
+</header>
+
+<main>
+<section class="hero" id="hero">
+  <div class="hero__slash hero__slash--a"></div>
+  <div class="hero__slash hero__slash--b"></div>
+  <div class="hero__copy">
+    <p class="eyebrow">Салон красоты · ежедневно 10–20</p>
+    <h1><span>Красота</span><span class="it">как&nbsp;наследие</span></h1>
+    <p class="lead">Стрижки, цвет, ногти, брови и уход за волосами в одном месте. Приходите на час, уходите с образом, который хочется носить.</p>
+    <div class="hero__cta">
+      <a class="btn btn--gold" href="#prices">Услуги и цены</a>
+      <a class="btn btn--ghost" href="#houses">Направления</a>
+    </div>
+  </div>
+  <div class="hero__crest" aria-hidden="true">
+    <svg class="crest"><use href="#crown"/></svg>
+    <div class="crest__ring"></div>
+    <div class="crest__ring crest__ring--2"></div>
+    <p class="crest__word">Династия</p>
+    <p class="crest__sub">салон красоты</p>
+  </div>
+  <ul class="facts">
+    <li><b>4</b><span>направления</span></li>
+    <li><b>10–20</b><span>часы работы</span></li>
+    <li><b>29</b><span>услуг в прайсе</span></li>
+  </ul>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>Стрижки</span><i>✦</i><span>Окрашивание</span><i>✦</i><span>Маникюр</span><i>✦</i><span>Брови</span><i>✦</i><span>Карвинг</span><i>✦</i><span>СПА для волос</span><i>✦</i><span>Солярий</span><i>✦</i>
+    <span>Стрижки</span><i>✦</i><span>Окрашивание</span><i>✦</i><span>Маникюр</span><i>✦</i><span>Брови</span><i>✦</i><span>Карвинг</span><i>✦</i><span>СПА для волос</span><i>✦</i><span>Солярий</span><i>✦</i>
+  </div>
+</div>
+
+<section class="houses" id="houses">
+  <div class="wrap">
+    <p class="eyebrow">Четыре дома</p>
+    <h2>Всё, что нужно образу, <em>под одной крышей</em></h2>
+    <div class="houses__grid">
+      <article class="house" data-tab="hair">
+        <span class="house__num">I</span>
+        <h3>Дом волос</h3>
+        <p>Женские, мужские и детские стрижки, укладки и причёски на любой повод.</p>
+        <a href="#prices" data-go="hair">Смотреть цены <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="house house--tall" data-tab="color">
+        <span class="house__num">II</span>
+        <h3>Дом цвета</h3>
+        <p>Один тон, мелирование, тонирование, балаяж, шатуш, омбре, Эйр тач и творческие эксперименты.</p>
+        <a href="#prices" data-go="color">Смотреть цены <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="house" data-tab="care">
+        <span class="house__num">III</span>
+        <h3>Дом ухода</h3>
+        <p>СПА-процедуры для волос, карвинг, диагностика трихометром.</p>
+        <a href="#prices" data-go="care">Смотреть цены <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="house" data-tab="look">
+        <span class="house__num">IV</span>
+        <h3>Дом образа</h3>
+        <p>Маникюр, брови, мехенди, макияж, брейды и вертикальный солярий.</p>
+        <a href="#prices" data-go="look">Смотреть цены <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="prices" id="prices">
+  <div class="wrap">
+    <p class="eyebrow">Прайс-лист</p>
+    <h2>Цены <em>без сюрпризов</em></h2>
+    <div class="pricebar">
+      <div class="tabs" id="tabs" role="tablist" aria-label="Категории услуг"></div>
+      <label class="search">
+        <span class="visually-hidden">Найти услугу</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        <input id="q" type="search" placeholder="Найти услугу: стрижка, маникюр…" autocomplete="off" enterkeyhint="search">
+      </label>
+    </div>
+    <ul class="ledger" id="ledger" aria-live="polite">
+      <noscript><li><span class="n">Включите JavaScript, чтобы увидеть прайс.</span></li></noscript>
+    </ul>
+    <p class="note">Цены ориентировочные и зависят от длины и густоты волос, сложности работы и мастера. Точную сумму назовут при записи.</p>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap visit__grid">
+    <div>
+      <p class="eyebrow">Время работы</p>
+      <h2>Ждём вас <em>каждый день</em></h2>
+      <dl class="info">
+        <div><dt>Часы работы</dt><dd>ежедневно с 10:00 до 20:00</dd></div>
+        <div><dt>Направления</dt><dd><a href="#houses">волосы, цвет, уход, образ</a></dd></div>
+        <div><dt>Прайс</dt><dd><a href="#prices">29 услуг с ценами</a></dd></div>
+      </dl>
+      <div class="hero__cta">
+        <a class="btn btn--gold" href="#prices">Услуги и цены</a>
+        <a class="btn btn--ghost" href="#houses">Направления</a>
+      </div>
+    </div>
+    <a class="map" href="#prices" aria-label="Смотреть прайс">
+      <svg viewBox="0 0 400 300" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
+        <g fill="none" stroke="rgba(246,224,164,.25)" stroke-width="1">
+          <path d="M0 80 L400 120 M0 200 L400 160 M120 0 L160 300 M270 0 L240 300 M0 260 L400 230"/>
+        </g>
+        <circle cx="200" cy="140" r="60" fill="none" stroke="rgba(246,224,164,.3)"/>
+        <circle cx="200" cy="140" r="100" fill="none" stroke="rgba(246,224,164,.15)"/>
+        <use href="#crown" x="170" y="95" width="60" height="45"/>
+        <circle cx="200" cy="150" r="5" fill="#f3d58b"/>
+      </svg>
+      <span>Смотреть прайс →</span>
+    </a>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <svg class="brand__crown" aria-hidden="true"><use href="#crown"/></svg>
+  <p>© Салон красоты «Династия»</p>
+  <a href="#hero">Наверх ↑</a>
+</footer>
+
+<nav class="dock" aria-label="Быстрые действия">
+  <a class="dock__main" href="#prices">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4zM4 11h16v2H4zM4 17h10v2H4z" fill="currentColor"/></svg>
+    Цены
+  </a>
+  <a href="#houses">Услуги</a>
+  <a href="#visit">Часы</a>
+</nav>
+<script src="script.js"></script>
+</body>
+</html>
